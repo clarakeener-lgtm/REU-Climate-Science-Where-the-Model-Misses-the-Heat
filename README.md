@@ -13,4 +13,4 @@ Large raw datasets are not included in this repository due to file size and data
 
 ## How to use
 
-Open the notebooks in the `notebooks/` folder and run them in numerical order.
+Open the notebooks in the `notebooks/` folder and run them in (numerical?) order.
