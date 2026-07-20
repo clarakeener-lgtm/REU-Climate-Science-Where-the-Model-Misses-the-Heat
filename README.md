@@ -1,6 +1,6 @@
 # REU Climate Science Project: Where the Model Misses the Heat
 
-This repository contains Jupyter notebooks used for my REU project analyzing differences between WRF-LES surface temperature output and Landsat 8–9 land surface temperature observations.
+This repository contains Jupyter notebooks used for my REU project analyzing differences between WRF-LES skin temperature output and Landsat 8–9 land surface temperature observations.
 
 ## Contents
 
